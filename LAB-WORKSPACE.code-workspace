@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"path": "LabGuide"
+		},
+		{
+			"path": "a1.2-AI-Exploration"
+		}
+	],
+	"settings": {
+		"files.exclude": {
+			"**/.git": true,
+			"**/.svn": true,
+			"**/.hg": true,
+			"**/CVS": true,
+			"**/.DS_Store": true,
+			"**/.placeholder": true,
+			"**/.gitkeep": true
+		},
+		"git.openRepositoryInParentFolders":"always",
+		"chat.instructionsFilesLocations": {
+ 		    "LabGuide/.github/instructions": true
+		 },
+		 "chat.useAgentsMdFile": true,
+		 "editor.inlineSuggest.enabled": false,
+		 "github.copilot.editor.enableCodeActions": false		 
+	}
+}
